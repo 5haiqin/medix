@@ -5,6 +5,7 @@ requests
 python-dotenv
 openai
 supabase
+django-environ
 # Deployment Requirements
 gunicorn
 psycopg2-binary
