@@ -1,0 +1,24 @@
+DEPLOYMENT ENVIRONMENT VARIABLES
+================================
+
+To deploy this project to Render.com or Heroku, you MUST set the following Environment Variables in their dashboard:
+
+1. DJANGO SETTINGS
+------------------
+SECRET_KEY=django-insecure-prod-key-CHANGE-THIS
+DEBUG=False
+ALLOWED_HOSTS=.onrender.com,.herokuapp.com,localhost
+
+2. SUPABASE (DATABASE & API)
+----------------------------
+SUPABASE_URL=https://oxehvkvylwalcmrzdycf.supabase.co
+SUPABASE_ANON_KEY=[Your Supabase Anon Key from the Project Dashboard]
+
+3. TELEGRAM BOT (NOTIFICATIONS)
+-------------------------------
+TELEGRAM_BOT_TOKEN=[Your Telegram Bot Token]
+
+4. DATABASE (OPTIONAL / IF USING DJANGO ORM)
+--------------------------------------------
+DATABASE_URL=postgres://postgres:[PASSWORD]@[HOST]:5432/postgres
+*Note: The current prototype uses the Supabase Python API Client directly, so DATABASE_URL is technically optional unless you revert to Django ORM.*

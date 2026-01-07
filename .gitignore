@@ -1,0 +1,26 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+venv/
+env/
+
+# Dependencies
+node_modules/
+backend/staticfiles/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database & Secrets
+*.sqlite3
+.env
+*.bak
+
+# Builds
+dist/
+build/
+*.log
