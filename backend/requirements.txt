@@ -3,7 +3,7 @@ djangorestframework
 django-cors-headers
 requests
 python-dotenv
-openai
+google-generativeai
 supabase
 django-environ
 # Deployment Requirements
